@@ -17,11 +17,13 @@
     "kershvrc/AchievementManager",
     "kershvrc/AnnouncementLoader",
     "kershvrc/GuiStyleBatchEditor",
+    "kershvrc/LightmapDataCopier",
     "kershvrc/PlayerDetailsLogger",
     "kershvrc/PlaytimeLeaderboard",
     "kershvrc/Udonadmin",
     "kershvrc/UdonCamera",
     "kershvrc/UdonElevator",
-    "kershvrc/UdonRoomManger"
+    "kershvrc/UdonRoomManger",
+    "kershvrc/VR-TP"
   ]
 }
