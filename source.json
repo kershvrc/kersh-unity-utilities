@@ -1,14 +1,14 @@
 ﻿{
     "name":  "KershVRC Tools",
     "id":  "com.kershvrc.vpm",
-    "url":  "https://kershvrc.github.io/vpm/index.json",
+    "url":  "https://kershvrc.github.io/kersh-unity-utilities/index.json",
     "author":  {
                    "name":  "kershvrc",
                    "url":  "https://github.com/kershvrc"
                },
     "description":  "Custom VRChat Udon tools and utilities by kershvrc.",
     "infoLink":  {
-                     "url":  "https://github.com/kershvrc/vpm",
+                     "url":  "https://github.com/kershvrc/kersh-unity-utilities",
                      "text":  "View on GitHub"
                  },
     "githubRepos":  [
