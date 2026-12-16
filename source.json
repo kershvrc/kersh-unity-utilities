@@ -1,29 +1,32 @@
 {
-  "name": "KershVRC Tools",
-  "id": "com.kershvrc.vpm",
-  "url": "https://kershvrc.github.io/kersh-unity-utilities/index.json",
-  "author": {
-    "name": "kershvrc",
-    "url": "https://github.com/kershvrc"
-  },
-  "description": "Custom VRChat Udon tools and utilities by kershvrc.",
-  "infoLink": {
-    "url": "https://github.com/kershvrc/kersh-unity-utilities",
-    "text": "View on GitHub"
-  },
-  "bannerUrl": "banner.png",
-  "packages": [],
-  "githubRepos": [
-    "kershvrc/AchievementManager",
-    "kershvrc/AnnouncementLoader",
-    "kershvrc/GuiStyleBatchEditor",
-    "kershvrc/LightmapDataCopier",
-    "kershvrc/PlayerDetailsLogger",
-    "kershvrc/PlaytimeLeaderboard",
-    "kershvrc/Udonadmin",
-    "kershvrc/UdonCamera",
-    "kershvrc/UdonElevator",
-    "kershvrc/UdonRoomManger",
-    "kershvrc/VR-TP"
-  ]
+    "name":  "KershVRC Tools",
+    "id":  "com.kershvrc.vpm",
+    "url":  "https://kershvrc.github.io/kersh-unity-utilities/index.json",
+    "author":  {
+                   "name":  "kershvrc",
+                   "url":  "https://github.com/kershvrc"
+               },
+    "description":  "Custom VRChat Udon tools and utilities by kershvrc.",
+    "infoLink":  {
+                     "url":  "https://github.com/kershvrc/kersh-unity-utilities",
+                     "text":  "View on GitHub"
+                 },
+    "bannerUrl":  "banner.png",
+    "packages":  [
+
+                 ],
+    "githubRepos":  [
+                        "kershvrc/AchievementManager",
+                        "kershvrc/AnnouncementLoader",
+                        "kershvrc/GuiStyleBatchEditor",
+                        "kershvrc/LightmapDataCopier",
+                        "kershvrc/MakeTextScrollable",
+                        "kershvrc/PlayerDetailsLogger",
+                        "kershvrc/PlaytimeLeaderboard",
+                        "kershvrc/Udonadmin",
+                        "kershvrc/UdonCamera",
+                        "kershvrc/UdonElevator",
+                        "kershvrc/UdonRoomManger",
+                        "kershvrc/VR-TP"
+                    ]
 }
