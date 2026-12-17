@@ -29,6 +29,57 @@ const PACKAGES = {
 {{~ end ~}}
 };
 
+const TOOL_INFO = {
+  "com.kershvrc.achievementmanager": {
+    url: "https://github.com/kershvrc/AchievementManager",
+    description: "Modular VRChat achievement progression and points shop with persistent player data, editor tools, and an in-world progress HUD.",
+  },
+  "com.kershvrc.announcementloader": {
+    url: "https://github.com/kershvrc/AnnouncementLoader",
+    description: "Loads remote text announcements and displays them on a generated, scrollable world-space board.",
+  },
+  "com.kershvrc.guistylebatcheditor": {
+    url: "https://github.com/kershvrc/GuiStyleBatchEditor",
+    description: "Unity Editor window for filtering UI hierarchies and batch-editing text, button, image, and background styles.",
+  },
+  "com.kershvrc.lightmapdatacopier": {
+    url: "https://github.com/kershvrc/LightmapDataCopier",
+    description: "Copies baked lightmap assignments between matching objects in two hierarchies, with Undo support.",
+  },
+  "com.kershvrc.maketextscrollable": {
+    url: "https://github.com/kershvrc/MakeTextScrollable",
+    description: "Unity Editor tools for creating VRChat laser-pointer-compatible scrollable text and announcement boards.",
+  },
+  "com.kershvrc.playerdetailslogger": {
+    url: "https://github.com/kershvrc/PlayerDetailsLogger",
+    description: "World-space player session logger showing join/leave events, elapsed time, local time, and player details.",
+  },
+  "com.kershvrc.playtimeleaderboard": {
+    url: "https://github.com/kershvrc/PlaytimeLeaderboard",
+    description: "Tracks player playtime and joins for an in-world leaderboard, with optional cross-session cloud syncing.",
+  },
+  "com.kershvrc.udonadmin": {
+    url: "https://github.com/kershvrc/Udonadmin",
+    description: "Rank-based VRChat world moderation panel with player controls, punishments, messaging, and action logging.",
+  },
+  "com.kershvrc.udoncamera": {
+    url: "https://github.com/kershvrc/UdonCamera",
+    description: "In-world VRChat camera viewer with multiple feeds, adjustable controls, and optional synchronized viewing.",
+  },
+  "com.kershvrc.udonelevator": {
+    url: "https://github.com/kershvrc/UdonElevator",
+    description: "Networked VRChat elevator with configurable doors, proximity calls, floor controls, and optional audio.",
+  },
+  "com.kershvrc.udonroommanger": {
+    url: "https://github.com/kershvrc/UdonRoomManger",
+    description: "Modular instance room system with public or PIN-protected rooms, occupancy tracking, and a world-space menu.",
+  },
+  "com.kershvrc.vrtp": {
+    url: "https://github.com/kershvrc/VR-TP",
+    description: "Lightweight Udon teleport trigger with optional VR-only access and desktop prompt hiding.",
+  },
+};
+
 const setTheme = () => {
   const isDarkTheme = () => window.matchMedia("(prefers-color-scheme: dark)").matches;
   if (isDarkTheme()) {
@@ -46,6 +97,23 @@ const setTheme = () => {
   });
 
   const packageGrid = document.getElementById('packageGrid');
+
+  Object.entries(TOOL_INFO).forEach(([packageId, tool]) => {
+    const row = packageGrid.querySelector(`fluent-data-grid-row[data-package-id="${packageId}"]`);
+    if (!row) return;
+
+    const details = row.querySelector('.col');
+    const description = details?.querySelector('.caption1');
+    if (description) description.textContent = tool.description;
+
+    const projectLink = document.createElement('a');
+    projectLink.className = 'projectPageLink';
+    projectLink.href = tool.url;
+    projectLink.target = '_blank';
+    projectLink.rel = 'noopener noreferrer';
+    projectLink.textContent = 'Project page';
+    details?.appendChild(projectLink);
+  });
 
   const searchInput = document.getElementById('searchInput');
   searchInput.addEventListener('input', ({ target: { value = '' }}) => {
